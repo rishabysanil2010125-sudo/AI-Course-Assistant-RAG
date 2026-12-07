@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+venv/
+*.pyc
+videos/
+audios/
+jsons/
+embeddings.joblib
+prompt.txt
+response.txt
