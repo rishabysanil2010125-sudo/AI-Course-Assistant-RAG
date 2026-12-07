@@ -23,6 +23,23 @@ The current implementation is designed for a web development video course.
 - **Context-Aware Responses:** Generates answers based on retrieved course material.
 - **Course-Specific Assistance:** Designed to answer questions related to the available educational content.
 
+- ## 📸 Project Screenshots
+
+### 🤖 AI-Powered Question Answering
+
+The RAG-based assistant answers student questions by retrieving
+relevant lecture content and identifying the corresponding
+video titles and timestamps.
+
+![RAG Assistant Output](rag-output.png)
+
+### ⚙️ Embedding Generation Process
+
+Lecture transcripts are converted into vector embeddings
+using Ollama and BGE-M3 for semantic retrieval.
+
+![Embedding Generation](embedding-process.png)
+
 ## 🛠️ Technologies Used
 
 | Technology | Purpose |
